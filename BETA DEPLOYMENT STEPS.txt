@@ -1,0 +1,37 @@
+connect idea server -> idea@0987
+connect beta server -> beta@121
+
+
+(IDEA SERVER )inside React_Source Code
+ git pull origin main
+ MNFQA
+ a3db3aeb18d3ac9649fb5f3278b37ab3d893f620
+
+
+(BETA SERVER ) give permissions
+sudo chown -R mnfbeta:mnfbeta /home/mnfbeta/mnf/app/build/
+sudo chmod -R u+rwX /home/mnfbeta/mnf/app/build/
+sudo chown -R mnfbeta:mnfbeta /home/mnfbeta/mnf/app/static/
+sudo chmod -R u+rwX /home/mnfbeta/mnf/app/static/
+beta passowrd needed => beta@121
+
+(IDEA SERVER )inside root
+.env change project name
+./build.sh
+beta password needed => beta@121
+
+(BETA SERVER) add files for deploy
+sudo git add /home/mnfbeta/mnf/app/static/media (optional)
+
+sudo git pull origin main
+sudo git add /home/mnfbeta/mnf/app/build
+sudo git add /home/mnfbeta/mnf/app/static/css
+sudo git add /home/mnfbeta/mnf/app/static/js
+sudo git commit -m "ideamall build"
+sudo git push origin main
+
+MNFQA
+a3db3aeb18d3ac9649fb5f3278b37ab3d893f620
+
+sudo supervisorctl restart mnf_gunicorn
+beta@121

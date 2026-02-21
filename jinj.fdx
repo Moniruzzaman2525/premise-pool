@@ -1,0 +1,1516 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<FinalDraft DocumentType="Script" Template="No" Version="5">
+
+  <Content>
+    <Paragraph Type="Transition">
+      <Text>﻿FADE IN:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="6/8" Page="1" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="PRODUCER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. OFFICE – DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam is waiting with a bound script in his hand. The lift arrives, the door opens and closes and the lift departs.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam is looking towards the entrance to the building.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Lift comes again and the door opens. Rustam notices the producer entering the building.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>As the lift door begins to close, Rustam stops it. Producer enters the lift. Rustam follows. The lift door closes and the lift moves.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sir, listen to my script.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>PRODUCER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Pitch!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(opening the script)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sir, this is the story of a woman whose husband and children were hanged in 	front of her eyes. In the fire of revenge, she…</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The lift door opens.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>PRODUCER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Goodbye... Until next time.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Producer goes out. Lift door closes again.</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="2 1/8" Page="1" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="JINN">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="LORD SHIVA">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. BEDROOM - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam is sleeping on the floor. We notice a steel glass with water kept on his bedside.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Lord Shiva appears in a dream.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>LORD SHIVA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Bachcha Rustam, we have come to reward you with patience</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Lord Shiva disappears. We notice a lamp (Chirag) next to the glass of water.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam wakes up. As he picks up the glass of water, it rubs on the lamp. The lamp lights.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The torso of a happy and pleasant Jinn, hanging in the mid air with MNF Written on his T-shirt crouch to stand and bows To Rustam.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam gets frightened.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Who are you, brother?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am the blessing of Lord Shiva.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What can you do?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>As you command, my Lord.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Can you pitch my script?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Give the script, my lord.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>RUSTAM gives him the bound script.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn. On the screen, the pitch deck of this script starts.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You are amazing, brother! Will you have some breakfast?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My lord, I only consume bandwidth..</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I wrote this script in Hindi. The darn producer is asking for it in Kannada.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn. On screen Kannada translation of the script flashes out.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Wow, brother! Can you do it in French as well?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn. French translation of the script flashes on the screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And in how many languages can you do?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn. Jinn does great sword 180 turn. For 200 milliseconds each, different language translations flash out on the screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(vo)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>In 114 languages, my lord.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Along with the pitch, you'll have to send a one-pager to the producer too!</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn. One pager of the script flashes out of the screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(vo)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>One-pager too, character introduction too, script analysis too, and line-by-line narration too!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I will send.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam stretches his arms.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(contd.)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And what should I do with you?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Turn off the lights, my lord!</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam puts off the flame with his fingers. Jinn disappears.</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="2/8" Page="3" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="PRODUCER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. PRODUCER’S OFFICE - DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Producer shakes hand with Rustam.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>PRODUCER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Brother Rustam, quickly estimate the budget.</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="4/8" Page="4" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="JINN">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. UPGRADED DRAWING ROOM - EVENING</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam rubs the lamp with a coin. Jinn crouch to stand.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>As you command, my lord..</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He is asking for a budget estimate!</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn. Project calendar flashes out on the screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Take the entire schedule, my lord. Also, the budget for each activity, both activity-wise and day-wise.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam puts off the flame.</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="3/8" Page="4" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="PRODUCER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. PRODUCER’S OFFICER – DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Producer is sitting on chair while laughing before his computer screen. He looks at Rustam.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>PRODUCER</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>How did you do it so quickly?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's the blessing of Lord Shiva, boss!</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="7/8" Page="4" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="JINN">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="ROOPSI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. RESTAURANT - EVENING</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Well dressed Rustam is sitting on the chair in the Bar with Roopsi. Both are having drinks.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ROOPSI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>But I only have an empty story for now. It will take a lot of time to write the script.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What should I do? Should I call him here?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ROOPSI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Really ?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam takes out the lamp from his bag and rubs it with a spoon. Jinn crouch to stand. The torso of the Jinn is hanging in the mid air.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>As you command, my lord.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The story flashes out on the screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What can you do with this story?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn. The script flashes out on the screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN(VOICE OVER)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Here is the script, my lord.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Roopsi looks at the script.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ROOPSI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Rustam, will you marry me?</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="4/8" Page="5" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="JINN">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. POSH DRAWING ROOM - EVENING</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam and Roopsi are playing with a pet dog. The dog brings the lamp and drops it on the ground. Jinn crouch to stand.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sorry, buddy, it was a mistake.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>As you command, my lord.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Tell me another way to earn money, buddy!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'll put the script up for auction.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The auction setup page appears on the screen</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="2/8" Page="5" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ACTOR">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. PRODUCER’S OFFICE - DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Actor is watching the line by line narration on the screen. Rustam and Producer are playing chess.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ACTOR</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Rustam brother, can you just hear or can you also see?</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="3/8" Page="6" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="JINN">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. POSH DRAWING ROOM - EVENING</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn is hanging idle.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Can you show the script?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(vo)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am indeed showing the script.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>This script flashes out in the left half of the video.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="1/8" Page="6" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>DISSOLVE</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="4/8" Page="6" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="ACTOR">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="ACTRESS">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="DIRECTOR">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. PRODUCER’S OFFICER – DAY</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Script and Dummy film is running on the computer screen. Director, Actor and Actress are watching it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ACTRESS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My face looks so dirty. Eeeeeeeeeee.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ACTOR</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My nose looks like a samosa</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>DIRECTOR</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We have to make a floor plan and storyboard, right?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam moves his Knight. Producer is checkmated</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>There are two more files in the same folder. Look.</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="1" Page="7" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="JINN">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="PRODUCER">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="ROOPSI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RUSTAM">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>INT. POSH DRAWING ROOM - EVENING</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Roopsi and Rustam are cutting the marriage anniversary cake. Rustam's phone rings.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>PRODUCER</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(vo)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Rustam brother, we have to release the film. In how many languages should we add subtitles?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I will tell you..</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rutam Keeps the phone down and rubs the lamp. Jinn crouch to stand.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Happy Marriage Anniversary, my lord and lady!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Is subtitling possible?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn does great sword 180 turn. Quick sequence of a clip subtitled in several languages plays on the screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(vo)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>In 114 languages, my lord.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ROOPSI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do we need to go to the studio for dubbing?</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A quick clip of a dubbed film with one sentence each in three languages plays on the screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Currently in 15 languages, my lady.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>RUSTAM</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Brother friend! The blessing of Lord Shiva should be for everyone! I command you to serve all the screenwriters and filmmakers in the world. Keep consuming bandwidth and live long!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>JINN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>As you command, my lord.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Jinn transforms into an MNF homepage on a computer screen.</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <SceneProperties Length="3/8" Page="8" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>INT. BEDROOM – MORNING</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam wakes up from his bed on the floor. There is no lamp next to the glass.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Rustam drinks the water from the glass, opens his laptop and on the MNF home page, clicks the feedback video.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>The Feedback Video plays out.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>As the feedback Video ends, Rustam signs in with Google and</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>clicks the ‘Grab a Life membership button’.</Text>
+    </Paragraph>
+  </Content>
+
+  <Watermarking Opacity="70" Position="Diagonal Descending">
+    <DynamicContent>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    </DynamicContent>
+    <Distribution/>
+    <WatermarkImage Height="144"></WatermarkImage>
+  </Watermarking>
+
+  <HeaderAndFooter FooterFirstPage="Yes" FooterVisible="No" HeaderFirstPage="No" HeaderVisible="Yes" StartingPage="1">
+    <Header>
+      <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <DynamicLabel AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Page #"/>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+      </Paragraph>
+    </Header>
+    <Footer>
+      <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""> </Text>
+      </Paragraph>
+    </Footer>
+  </HeaderAndFooter>
+
+  <SpellCheckIgnoreLists>
+    <IgnoredRanges/>
+    <IgnoredWords/>
+  </SpellCheckIgnoreLists>
+
+  <PageLayout BackgroundColor="#FFFFFFFFFFFF" BottomMargin="72" BreakDialogueAndActionAtSentences="Yes" DocumentLeading="Normal" FooterMargin="36" ForegroundColor="#000000000000" HeaderMargin="36" InvisiblesColor="#A0A0A0A0A0A0" TopMargin="72" UsesSmartQuotes="No">
+    <PageSize Height="11.00" Width="8.50"/>
+    <AutoCastList AddParentheses="Yes" AutomaticallyGenerate="Yes" CastListElement="Cast List"/>
+  </PageLayout>
+
+  <WindowState Height="743" Left="96" Mode="Normal" Top="96" Width="2044"/>
+
+  <TextState Scaling="100" Selection="0,0" ShowInvisibles="No"/>
+
+  <ElementSettings Type="General">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="General" ReturnKey="General" Shortcut="" WinShortcut="0"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Scene Heading">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Action" Shortcut="" WinShortcut="1"/>
+    <Outline CanHide="No" Level="2"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Action">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Action" ReturnKey="Action" Shortcut="" WinShortcut="2"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Character">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="3.50" RightIndent="7.25" SpaceBefore="12" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Character" ReturnKey="Dialogue" Shortcut="" WinShortcut="3"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Parenthetical">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="3.00" RightIndent="5.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Parenthetical" ReturnKey="Dialogue" Shortcut="" WinShortcut="4"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Dialogue">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="2.50" RightIndent="6.00" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Dialogue" ReturnKey="Action" Shortcut="" WinShortcut="5"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Transition">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="5.50" RightIndent="7.10" SpaceBefore="12" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Transition" ReturnKey="Scene Heading" Shortcut="" WinShortcut="6"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Shot">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Action" Shortcut="" WinShortcut="7"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Cast List">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Action" ReturnKey="Action" Shortcut="" WinShortcut="8"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="New Act">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="Yes"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Scene Heading" Shortcut="" WinShortcut="9"/>
+    <Outline CanHide="No" Level="4"/>
+  </ElementSettings>
+
+  <ElementSettings Type="End of Act">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="Character" ReturnKey="New Act" Shortcut="" WinShortcut="Shift+9"/>
+    <Outline CanHide="No" Level="4"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline Body">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Courier Final Draft" RevisionID="0" Size="10" Style="Italic+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="General" ReturnKey="Outline Body" Shortcut="" WinShortcut="Shift+0"/>
+    <Outline CanHide="Yes" Level="0"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 1">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Courier Final Draft" RevisionID="0" Size="10" Style="Italic+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="7.50" SpaceBefore="10" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="General" ReturnKey="Outline Body" Shortcut="" WinShortcut="Shift+1"/>
+    <Outline CanHide="Yes" Level="4"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 2">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Courier Final Draft" RevisionID="0" Size="10" Style="Italic+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.38" RightIndent="7.50" SpaceBefore="10" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="General" ReturnKey="Outline Body" Shortcut="" WinShortcut="Shift+2"/>
+    <Outline CanHide="Yes" Level="3"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 3">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Italic+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="General" ReturnKey="Outline Body" Shortcut="" WinShortcut="Shift+3"/>
+    <Outline CanHide="Yes" Level="2"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 4">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Italic+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.63" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No"/>
+    <Behavior PaginateAs="General" ReturnKey="Outline Body" Shortcut="" WinShortcut="Shift+4"/>
+    <Outline CanHide="Yes" Level="1"/>
+  </ElementSettings>
+
+  <TitlePage>
+    <HeaderAndFooter FooterFirstPage="Yes" FooterVisible="No" HeaderFirstPage="No" HeaderVisible="Yes" StartingPage="1">
+      <Header>
+        <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <DynamicLabel AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Page #"/>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+        </Paragraph>
+      </Header>
+      <Footer>
+        <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""> </Text>
+        </Paragraph>
+      </Footer>
+    </HeaderAndFooter>
+    <Content>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="24" Style="">(Name of Project)</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="18" Style="">by</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="18" Style="">(Name of First Writer)</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="18" Style="">(Based on, If Any)</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="18" Style="">Revisions by</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="18" Style="">(Names of Subsequent Writers,</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="18" Style="">in Order of Work Performed)</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="18" Style="">Current Revisions by</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="18" Style="">(Current Writer, date)</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="14" Style="">Name</Text>
+      </Paragraph>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="14" Style="">Address</Text>
+      </Paragraph>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="14" Style="">Phone</Text>
+      </Paragraph>
+    </Content>
+    <TextState Scaling="60" Selection="4,21" ShowInvisibles="No"/>
+  </TitlePage>
+
+  <SmartType>
+    <Characters>
+      <Character>RUSTAM</Character>
+      <Character>PRODUCER</Character>
+      <Character>LORD SHIVA</Character>
+      <Character>JINN</Character>
+      <Character>ROOPSI</Character>
+      <Character>ACTOR</Character>
+      <Character>ACTRESS</Character>
+      <Character>DIRECTOR</Character>
+    </Characters>
+    <Extensions>
+      <Extension>(V.O.)</Extension>
+      <Extension>(O.S.)</Extension>
+      <Extension>(O.C.)</Extension>
+      <Extension>(CONT'D)</Extension>
+      <Extension>(SUBTITLE)</Extension>
+      <Extension>(VOICE OVER)</Extension>
+    </Extensions>
+    <SceneIntros Separator=". ">
+      <SceneIntro>Int</SceneIntro>
+      <SceneIntro>Ext</SceneIntro>
+      <SceneIntro>I/E</SceneIntro>
+    </SceneIntros>
+    <Locations>
+      <Location>OFFICE – DAY</Location>
+      <Location>BEDROOM</Location>
+      <Location>PRODUCER'S OFFICE</Location>
+      <Location>UPGRADED DRAWING ROOM</Location>
+      <Location>PRODUCER'S OFFICER – DAY</Location>
+      <Location>RESTAURANT</Location>
+      <Location>POSH DRAWING ROOM</Location>
+      <Location>DISSOLVE</Location>
+      <Location>BEDROOM – MORNING</Location>
+    </Locations>
+    <TimesOfDay Separator=" - ">
+      <TimeOfDay>Day</TimeOfDay>
+      <TimeOfDay>Night</TimeOfDay>
+      <TimeOfDay>Afternoon</TimeOfDay>
+      <TimeOfDay>Morning</TimeOfDay>
+      <TimeOfDay>Evening</TimeOfDay>
+      <TimeOfDay>Later</TimeOfDay>
+      <TimeOfDay>Moments Later</TimeOfDay>
+      <TimeOfDay>Continuous</TimeOfDay>
+      <TimeOfDay>The Next Day</TimeOfDay>
+      <TimeOfDay>Magic Hour</TimeOfDay>
+      <TimeOfDay>Dawn</TimeOfDay>
+      <TimeOfDay>Dusk</TimeOfDay>
+      <TimeOfDay>Same</TimeOfDay>
+      <TimeOfDay>Same Time</TimeOfDay>
+    </TimesOfDay>
+    <Transitions>
+      <Transition>Cut To:</Transition>
+      <Transition>Fade In:</Transition>
+      <Transition>Fade Out.</Transition>
+      <Transition>Fade To:</Transition>
+      <Transition>Dissolve To:</Transition>
+      <Transition>Back To:</Transition>
+      <Transition>Match Cut To:</Transition>
+      <Transition>Jump Cut To:</Transition>
+      <Transition>Fade To Black.</Transition>
+      <Transition>Smash Cut To:</Transition>
+      <Transition>Cut to Black.</Transition>
+      <Transition>Time Cut:</Transition>
+      <Transition>﻿FADE IN:</Transition>
+      <Transition>CUT TO</Transition>
+      <Transition>TO:</Transition>
+    </Transitions>
+  </SmartType>
+
+  <MoresAndContinueds>
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <DialogueBreaks AutomaticCharacterContinueds="Yes" BottomOfPage="Yes" DialogueBottom="(MORE)" DialogueTop="(CONT'D)" TopOfNext="Yes"/>
+    <SceneBreaks ContinuedNumber="Yes" SceneBottom="(CONTINUED)" SceneBottomOfPage="No" SceneTop="CONTINUED:" SceneTopOfNext="No"/>
+  </MoresAndContinueds>
+
+  <LockedPages/>
+
+  <Revisions ActiveSet="1" Location="7.75" RevisionMode="No" RevisionsShown="Active" ShowPageColor="No">
+    <Revision Color="#EBEB62627B7B" FullRevision="No" ID="1" Mark="*" Name="First Revision" PageColor="#FFFFFFFFFFFF" Style=""/>
+    <Revision Color="#6363A7A7EFEF" FullRevision="No" ID="2" Mark="*" Name="Second Revision" PageColor="#FFFFFFFFFFFF" Style=""/>
+    <Revision Color="#8F8FC3C36A6A" FullRevision="No" ID="3" Mark="*" Name="Third Revision" PageColor="#FFFFFFFFFFFF" Style=""/>
+    <Revision Color="#E5E5CBCB6C6C" FullRevision="No" ID="4" Mark="*" Name="Fourth Revision" PageColor="#FFFFFFFFFFFF" Style=""/>
+  </Revisions>
+
+  <SplitState ActivePanel="1" CardsAcross="2" ShowAction="Yes" ShowSceneTitle="Yes" ShowSummary="Yes" SplitMode="None" SplitterPosition="2018">
+    <ScriptPanel DisplayMode="Page">
+      <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="9" Style=""/>
+    </ScriptPanel>
+  </SplitState>
+
+  <Macros>
+    <Macro Element="Scene Heading" Name="INT" Shortcut="Ctrl+Alt+1" Text="INT. " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="EXT" Shortcut="Ctrl+Alt+2" Text="EXT. " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="I/E" Shortcut="Ctrl+Alt+3" Text="I/E " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="DAY" Shortcut="Ctrl+Alt+4" Text=" - DAY" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="NIGHT" Shortcut="Ctrl+Alt+5" Text=" - NIGHT" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="SUNRISE" Shortcut="Ctrl+Alt+6" Text=" - SUNRISE" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="MAGIC" Shortcut="Ctrl+Alt+7" Text=" - MAGIC" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Parenthetical" Name="CONT" Shortcut="Ctrl+Alt+8" Text="continuing" Transition="Dialogue">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Parenthetical" Name="INTER" Shortcut="Ctrl+Alt+9" Text="interrupting" Transition="Dialogue">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="None" Name="" Shortcut="Ctrl+Alt+0" Text="" Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="CUTTO" Shortcut="Ctrl+Shift+Alt+1" Text="CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Action" Name="FADEIN" Shortcut="Ctrl+Shift+Alt+2" Text="FADE IN:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FADEOUT" Shortcut="Ctrl+Shift+Alt+3" Text="FADE OUT." Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FADETO" Shortcut="Ctrl+Shift+Alt+4" Text="FADE TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="DISSLV" Shortcut="Ctrl+Shift+Alt+5" Text="DISSOLVE TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="BACKTO" Shortcut="Ctrl+Shift+Alt+6" Text="BACK TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="MATCHCUT" Shortcut="Ctrl+Shift+Alt+7" Text="MATCH CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="JUMPCUT" Shortcut="Ctrl+Shift+Alt+8" Text="JUMP CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FBLACK" Shortcut="Ctrl+Shift+Alt+9" Text="FADE TO BLACK." Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+    <Macro Element="None" Name="" Shortcut="Ctrl+Shift+Alt+0" Text="" Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+        <ActivateIn Element="Cast List"/>
+        <ActivateIn Element="New Act"/>
+        <ActivateIn Element="End of Act"/>
+        <ActivateIn Element="Outline Body"/>
+        <ActivateIn Element="Outline 1"/>
+        <ActivateIn Element="Outline 2"/>
+        <ActivateIn Element="Outline 3"/>
+        <ActivateIn Element="Outline 4"/>
+      </Alias>
+    </Macro>
+  </Macros>
+
+  <Actors>
+    <Actor MacVoice="" Name="Man 1" Pitch="Normal" Speed="Medium" WinVoice="H"/>
+    <Actor MacVoice="" Name="Man 2" Pitch="Normal" Speed="Medium" WinVoice="H"/>
+    <Actor MacVoice="" Name="Woman 1" Pitch="Normal" Speed="Medium" WinVoice="H"/>
+    <Actor MacVoice="" Name="Woman 2" Pitch="Normal" Speed="Fast" WinVoice="H"/>
+    <Actor MacVoice="" Name="Boy 1" Pitch="Very High" Speed="Medium" WinVoice="H"/>
+    <Actor MacVoice="" Name="Boy 2" Pitch="High" Speed="Slow" WinVoice="H"/>
+    <Actor MacVoice="" Name="Girl 1" Pitch="Very High" Speed="Medium" WinVoice="H"/>
+    <Actor MacVoice="" Name="Girl 2" Pitch="Very High" Speed="Slow" WinVoice="H"/>
+    <Actor MacVoice="" Name="Old Man" Pitch="Low" Speed="Slow" WinVoice="H"/>
+    <Actor MacVoice="" Name="Old Woman" Pitch="Low" Speed="Slow" WinVoice="H"/>
+  </Actors>
+
+  <Cast>
+    <Narrator Actor=""/>
+    <Member Actor="" Character="RUSTAM"/>
+    <Member Actor="" Character="PRODUCER"/>
+    <Member Actor="" Character="LORD SHIVA"/>
+    <Member Actor="" Character="JINN"/>
+    <Member Actor="" Character="ROOPSI"/>
+    <Member Actor="" Character="ACTOR"/>
+    <Member Actor="" Character="ACTRESS"/>
+    <Member Actor="" Character="DIRECTOR"/>
+  </Cast>
+
+  <SceneNumberOptions LeftLocation="0.75" NumberScheme="1A" RightLocation="7.38" ShowNumbersOnLeft="Yes" ShowNumbersOnRight="Yes">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+  </SceneNumberOptions>
+
+  <CastList SortOption="Alphabetical">
+    <CustomOrder/>
+  </CastList>
+
+  <CharacterHighlighting>
+    <Character Color="#FFFFFFFFFFFF" Name="ACTOR" Visible="No"/>
+    <Character Color="#FFFFFFFFFFFF" Name="ACTRESS" Visible="No"/>
+    <Character Color="#FFFFFFFFFFFF" Name="DIRECTOR" Visible="No"/>
+    <Character Color="#FFFFFFFFFFFF" Name="JINN" Visible="No"/>
+    <Character Color="#FFFFFFFFFFFF" Name="LORD SHIVA" Visible="No"/>
+    <Character Color="#FFFFFFFFFFFF" Name="PRODUCER" Visible="No"/>
+    <Character Color="#FFFFFFFFFFFF" Name="ROOPSI" Visible="No"/>
+    <Character Color="#FFFFFFFFFFFF" Name="RUSTAM" Visible="No"/>
+  </CharacterHighlighting>
+
+  <SceneNavigatorPreferences>
+    <TableColumnSettings IsSortAscending="Yes" SortColumn="" TableIdentifier="NavDynScenes"/>
+  </SceneNavigatorPreferences>
+
+  <TagsNavigatorPreferences IsSortAscending="Yes" SortColumn=""/>
+
+  <AltCollection/>
+
+  <TargetScriptLength>120</TargetScriptLength>
+
+  <ListItems/>
+
+  <DisplayBoards>
+    <DisplayBoard Height="80" Id="236cf0a0-3e7b-4358-9fdf-b7a89ec45b73" ScrollOrigin="0,0" Type="StoryMap" Width="2000" ZoomLevel="100.000"/>
+    <DisplayBoard Height="10000" Id="48643710-d7a7-40d9-9752-828b07d01822" ScrollOrigin="0,0" Type="Beat" Width="24000" ZoomLevel="100.000"/>
+  </DisplayBoards>
+
+  <Writers/>
+
+  <WriterMarkup State="Off"/>
+
+  <TagData/>
+
+  <Characters>
+    <TableColumnSettings IsSortAscending="Yes" SortColumn="" TableIdentifier="NavDynCharacters"/>
+    <CharacterTraitData/>
+    <ChartOptions Identifier="InclusivityAnalysis">
+      <FilterSets>
+        <FilterSet Default="Yes">
+          <Filter Index="0" Name="Trait" Value="">
+            <Match></Match>
+          </Filter>
+          <Filter Index="0" Name="Count" Value="MIN">
+            <Match>1</Match>
+          </Filter>
+          <Filter Index="1" Name="Trait" Value="">
+            <Match></Match>
+          </Filter>
+        </FilterSet>
+      </FilterSets>
+    </ChartOptions>
+  </Characters>
+
+  <ScriptNotes/>
+
+  <Images/>
+
+  <Outlines Hidden="No"/>
+
+</FinalDraft>
